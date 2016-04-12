@@ -4,3 +4,13 @@ Welcome to the coins-2-sdk wiki!
 )} COINS 2.0
 ```
 For a first introduction follow the [Creating a bench tutorial](https://github.com/sysunite/coins-2-sdk/wiki/Tutorial-Creating-a-Bench).
+
+### Content
+**coins-cli usages**
+* [Installation](https://github.com/sysunite/coins-2-sdk/wiki/Coins-cli-installation)
+* [Coins Viewer](https://github.com/sysunite/coins-2-sdk/wiki/Coins-cli-viewer)
+* Coins OwlGenerator
+* Coins Map
+
+**coins-ap**
+* Reference
