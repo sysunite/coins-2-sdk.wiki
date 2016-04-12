@@ -1,5 +1,5 @@
 For demo purposes use the example container:
-[zhejiangdayuan.ccr](https://github.com/sysunite/coins-2-sdk/blob/master/doc/sample.ccr)
+[sample.ccr](https://github.com/sysunite/coins-2-sdk/blob/master/doc/sample.ccr)
 
 The coins viewer is run as follows:
 ```
