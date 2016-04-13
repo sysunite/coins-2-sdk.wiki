@@ -12,5 +12,6 @@ For a first introduction follow the [Creating a bench tutorial](https://github.c
 * [Coins OwlGenerator](https://github.com/sysunite/coins-2-sdk/wiki/Coins-cli-owlgenerator)
 * [Coins Map](https://github.com/sysunite/coins-2-sdk/wiki/Coins-cli-map)
 
-**coins-ap**
+**coins-api**
 * [Reference](https://github.com/sysunite/coins-2-sdk/wiki/Coins-api-reference)
+* [Full starterkit example set](https://github.com/sysunite/coins-2-sdk/wiki/Coins-api-starterkit)
