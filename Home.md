@@ -9,8 +9,8 @@ For a first introduction follow the [Creating a bench tutorial](https://github.c
 **coins-cli usages**
 * [Installation](https://github.com/sysunite/coins-2-sdk/wiki/Coins-cli-installation)
 * [Coins Viewer](https://github.com/sysunite/coins-2-sdk/wiki/Coins-cli-viewer)
-* Coins OwlGenerator
-* Coins Map
+* [Coins OwlGenerator](https://github.com/sysunite/coins-2-sdk/wiki/Coins-cli-owlgenerator)
+* [Coins Map](https://github.com/sysunite/coins-2-sdk/wiki/Coins-cli-map)
 
 **coins-ap**
-* Reference
+* [Reference](https://github.com/sysunite/coins-2-sdk/wiki/Coins-api-reference)
