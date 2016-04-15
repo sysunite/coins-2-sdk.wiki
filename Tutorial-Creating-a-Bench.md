@@ -20,7 +20,7 @@ Creating a Coins Container file (.ccr) typically consists of the following steps
 * Add the following references Project / Add References:
 ![dependencies](https://github.com/sysunite/coins-2-sdk/blob/master/doc/bench-dependencies.png)
 
-* Optionally, configure the logger
+* Optionally, configure the logger (e.g. with this [log4j.xml](https://github.com/sysunite/coins-2-sdk/raw/master/coins-api/src/test/resources/log4j.xml))
 ```c#
 using org.apache.log4j.xml;
 ...
