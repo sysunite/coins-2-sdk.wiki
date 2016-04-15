@@ -18,7 +18,13 @@ Creating a Coins Container file (.ccr) typically consists of the following steps
 * For C#, open the File / New Project / Classic Desktop / Empty Project.
 * Add the following references Project / Add References:
 ![dependencies](https://github.com/sysunite/coins-2-sdk/blob/master/doc/bench-dependencies.png)
-
+* Optionally, configure the logger
+```c#
+static void initLog()
+{
+    DOMConfigurator.configure(@"c:\log4j.xml");
+}
+```
 ## Instantiate
 
 ## Register ontologies
