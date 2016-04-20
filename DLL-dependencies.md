@@ -13,3 +13,4 @@ They can be taken from [ikvm 7.2](https://sourceforge.net/projects/ikvm/files/ik
 * IKVM.OpenJDK.Text.dll
 * IKVM.OpenJDK.Util.dll
 * IKVM.OpenJDK.XML.API.dll
+* IKVM.OpenJDK.XML.Parse.dll
