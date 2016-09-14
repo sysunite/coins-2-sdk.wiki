@@ -1,5 +1,3 @@
-Welcome to the coins-2-sdk wiki!
-
 ```bash
 )} COINS 2.0
 ```
@@ -8,9 +6,11 @@ For a first introduction follow the [Creating a bench tutorial](https://github.c
 ### Content
 **coins-cli usages**
 * [Installation](https://github.com/sysunite/coins-2-sdk/wiki/Coins-cli-installation)
+* [Coins Unzip](https://github.com/sysunite/coins-2-sdk/wiki/Coins-cli-unzip)
 * [Coins Viewer](https://github.com/sysunite/coins-2-sdk/wiki/Coins-cli-viewer)
-* [Coins OwlGenerator](https://github.com/sysunite/coins-2-sdk/wiki/Coins-cli-owlgenerator)
 * [Coins Map](https://github.com/sysunite/coins-2-sdk/wiki/Coins-cli-map)
+* [Coins Generate](https://github.com/sysunite/coins-2-sdk/wiki/Coins-cli-generate)
+* [Coins Validate](https://github.com/sysunite/coins-2-sdk/wiki/Coins-cli-validate)
 
 **coins-api**
 * [IDE setup](https://github.com/sysunite/coins-2-sdk/wiki/Tutorial-Creating-a-Bench)
