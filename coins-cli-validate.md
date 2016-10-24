@@ -1,0 +1,1 @@
+To validate the content of a .ccr file run the validator. Both a readable .html file can be generated or an .xml file to process automatically.
