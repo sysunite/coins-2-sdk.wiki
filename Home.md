@@ -5,7 +5,7 @@ For a first introduction follow the [Creating a bench tutorial](https://github.c
 
 ### Content
 **coins-cli usages**
-* [Installation](https://github.com/sysunite/coins-2-sdk/wiki/coins-cli-installation)
+* [Installation](https://github.com/sysunite/coins-2-sdk/wiki/Installation-of-coins-cli)
 * [Coins Unzip](https://github.com/sysunite/coins-2-sdk/wiki/coins-cli-unzip)
 * [Coins Viewer](https://github.com/sysunite/coins-2-sdk/wiki/coins-cli-viewer)
 * [Coins Map](https://github.com/sysunite/coins-2-sdk/wiki/coins-cli-map)
