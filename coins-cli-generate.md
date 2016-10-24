@@ -1,0 +1,1 @@
+The coins generator can generate Java classes that represent RDF classes. This can be useful for creating software that works with the Coins main objects or objects specified in an Object Library.
