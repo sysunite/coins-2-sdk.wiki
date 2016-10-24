@@ -1,0 +1,1 @@
+Quick tool to map some RDF file from one format to another. For example TTL to RDF/XML. Essentially this tool exposes some Jena functionality to the console.
