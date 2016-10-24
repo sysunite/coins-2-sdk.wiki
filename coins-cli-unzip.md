@@ -1,0 +1,1 @@
+Export the content of a .ccr file to a folder with files. This will be modelling files and attachment files.
