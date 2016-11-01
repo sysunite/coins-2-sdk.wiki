@@ -8,3 +8,8 @@ yo
 ```java
 yo
 ```
+##Strict checking of container content
+If you want the api to throw an InvalidContainerFileException any time a container file is openend that is missing some of the basic folders and files a container should have, set this static field to true:
+```java
+JenaCoinsContainer.STRICT = true;
+```
