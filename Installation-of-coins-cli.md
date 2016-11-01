@@ -3,7 +3,7 @@
 * Download the latest [coins-cli.jar](https://github.com/sysunite/coins-2-sdk/releases/tag/v1.1.501) and place it in a folder like /opt/coins/coins-cli.jar.
 
 * Create the following file: /usr/local/bin/coins-cli
-```
+```bash
 #!/usr/bin/env bash
 java -Xmx12g -jar /opt/coins/coins-cli.jar "$@"
 ```
@@ -14,11 +14,21 @@ java -Xmx12g -jar /opt/coins/coins-cli.jar "$@"
 
 ### Windows
 
-* Download the latest [coins-cli.exe](https://github.com/sysunite/coins-2-sdk/tree/master/dist/sdk/dll) and place it in a folder like C:\coins\coins-cli.exe.
+* Preferably use the jar mentioned above ([coins-cli.jar](https://github.com/sysunite/coins-2-sdk/releases/tag/v1.1.501)), store it in a folder like C:\Program Files\coins-2-sdk\ and create a bat-file with something similar to
+```bat
+java -Xmx12g -jar "C:\Program Files\coins-2-sdk\coins-cli.jar" "%*"
+```
+* Add the path of the location of the bat file to the path.
+
+#### or
+
+* Download the latest [coins-cli.exe](https://github.com/sysunite/coins-2-sdk/releases/tag/v1.1.501) and place it in a folder like C:\Program Files\coins-2-sdk\coins-cli.exe.
 
 * Copy the [relevant ikvm dlls](https://github.com/sysunite/coins-2-sdk/wiki/DLL-dependencies) to the same folder.
 
-* Add the C:\coins\ folder to the path.
+* Add the location of the executable to the path.
+
+#### and try
 
 * Try if the tool is available in the command window:
 
