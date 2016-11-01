@@ -1,11 +1,11 @@
-### Mac / unix
+### Mac / Unix
 
-* Download the latest [coins-cli.jar](https://github.com/sysunite/coins-2-sdk/tree/master/dist/sdk/jar) and place it in a folder like /opt/coins/coins-cli.jar.
+* Download the latest [coins-cli.jar](https://github.com/sysunite/coins-2-sdk/releases/tag/v1.1.501) and place it in a folder like /opt/coins/coins-cli.jar.
 
 * Create the following file: /usr/local/bin/coins-cli
 ```
 #!/usr/bin/env bash
-java -jar /opt/coins/coins-cli.jar "$@"
+java -Xmx12g -jar /opt/coins/coins-cli.jar "$@"
 ```
 
 * Try if the tool is available in the console:
