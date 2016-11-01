@@ -2,7 +2,9 @@
 
 In this tutorial we will be creating a bench.
 
-> (!) this tutorial was based on an earlier version of the api, it still needs to be updated
+>
+> (!) This tutorial was based on an earlier version of the api, use it as a inspirational guide
+>
 
 ![a bench](https://github.com/sysunite/coins-2-sdk/blob/master/doc/bench.png)
 
