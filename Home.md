@@ -14,6 +14,7 @@ For a first introduction follow the [Creating a bench tutorial](https://github.c
 
 **coins-api**
 * [IDE setup](https://github.com/sysunite/coins-2-sdk/wiki/Tutorial-Creating-a-Bench)
+* [For starters](https://github.com/sysunite/coins-2-sdk/wiki/For-Starters)
 * [GraphSet implementations](https://github.com/sysunite/coins-2-sdk/wiki/GraphSet-implementations)
 * [WOA](https://github.com/sysunite/coins-2-sdk/wiki/WOA)
 * [Reference](https://github.com/sysunite/coins-2-sdk/wiki/Coins-api-reference)
