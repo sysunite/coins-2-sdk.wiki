@@ -4,7 +4,7 @@ Please first read the [For Starters](https://github.com/sysunite/coins-2-sdk/wik
 
 ##Example
 ```java
-JenaCoinsContainer container = new JenaCoinsContainer(...)
+JenaCoinsContainer container = new JenaCoinsContainer(...
 Validator validator = new Validator(container, "COINS 2.0 Lite");
 // generate html
 validator.validate(reportFile, Validator.GENERATE_HTML);
