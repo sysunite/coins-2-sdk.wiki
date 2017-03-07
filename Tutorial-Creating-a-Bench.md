@@ -38,7 +38,6 @@ static void initLog()
 Creating one element inside a new container and setting one property.
 
 ```c#
-
 // Start container
 CoinsGraphSet graphSet = new InMemGraphSet("http://coins.bedrijf.com#");
 
@@ -94,8 +93,10 @@ Above, only code from the coins-api.dll was used. This is very generic. To make 
 
 ```c#
 // Start container
-JenaModelFactory factory = new JenaModelFactory();
-JenaCoinsContainer ccr = new JenaCoinsContainer(factory, "http://demo.nl#");
+CoinsGraphSet graphSet = new InMemGraphSet("http://coins.bedrijf.com#");
+
+// Create the container content
+JenaCoinsContainer ccr = new JenaCoinsContainer(graphSet, false, true);
 
 // Create individual
 Object bench = new Object(ccr);
@@ -113,8 +114,10 @@ The result is precisely as above, but now less code was needed.
 The next step is a more complex property.
 ```c#
 // Start container
-JenaModelFactory factory = new JenaModelFactory();
-JenaCoinsContainer ccr = new JenaCoinsContainer(factory, "http://demo.nl#");
+CoinsGraphSet graphSet = new InMemGraphSet("http://coins.bedrijf.com#");
+
+// Create the container content
+JenaCoinsContainer ccr = new JenaCoinsContainer(graphSet, false, true);
 
 // Property with a float value
 Object kolom = new Object(ccr);
@@ -172,6 +175,7 @@ The content is of the content.rdf is:
 Opening an existing container is a lot like starting a new one.
 
 ```c#
+
 // Start container
 JenaModelFactory factory = new JenaModelFactory();
 JenaCoinsContainer ccr = new JenaCoinsContainer(factory, "C:\\bench_tutorial\\bench.zip", "http://demo.nl#");
