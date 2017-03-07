@@ -38,9 +38,12 @@ static void initLog()
 Creating one element inside a new container and setting one property.
 
 ```c#
+
 // Start container
-JenaModelFactory factory = new JenaModelFactory();
-JenaCoinsContainer ccr = new JenaCoinsContainer(factory, "http://demo.nl#");
+CoinsGraphSet graphSet = new InMemGraphSet("http://coins.bedrijf.com#");
+
+// Create the container content
+JenaCoinsContainer ccr = new JenaCoinsContainer(graphSet, false, true);
 
 // Create individual
 RuntimeCoinsObject bench = new RuntimeCoinsObject(ccr, "http://www.coinsweb.nl/cbim-2.0.rdf#Object", "http://demo.nl#Object_Zitbank");
